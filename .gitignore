@@ -1,0 +1,6 @@
+build/
+install/
+log/
+.clear/
+lerobot/
+saved_datasets/

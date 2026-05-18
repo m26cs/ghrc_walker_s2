@@ -1,0 +1,10 @@
+<robot name="walker_s2">
+
+  <link name="base_link"/>
+
+  <joint name="base_to_world" type="fixed">
+    <parent link="base_link"/>
+    <child link="world"/>
+  </joint>
+
+</robot>
